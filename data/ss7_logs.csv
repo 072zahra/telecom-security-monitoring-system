@@ -1,0 +1,6 @@
+Time,Subscriber,Event
+10:00:00,923001111111,UpdateLocation
+10:01:00,923001111111,ProvideSubscriberInfo
+10:02:00,923001111111,ProvideSubscriberInfo
+10:05:00,923004444444,NormalUpdate
+10:10:00,923006666666,UpdateLocation
