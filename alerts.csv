@@ -8,3 +8,14 @@ Now,SS7,Subscriber Tracking,High,Subscriber 923001111111 received 2 ProvideSubsc
 11:00:00,SMPP,Unknown Sender,Medium,Unknown sender attempted to send SMS to 923001234567.
 11:02:00,SMPP,Bulk SMS Spam,High,Sender Unknown sent 280 SMS messages.
 11:02:00,SMPP,Unknown Sender,Medium,Unknown sender attempted to send SMS to 923007777777.
+2026-08-13 16:08:14,Web Security,SQL Injection,8,Possible SQL Injection detected: /login?id=1 OR 1=1
+2026-08-13 16:08:14,Web Security,Cross-Site Scripting (XSS),8,Possible XSS payload detected: /search?q=<script>alert(1)</script>
+2026-08-13 16:08:14,Web Security,Unauthorized Access Attempt,7,Possible unauthorized access detected: /admin/users
+2026-08-13 16:08:14,Web Security,Unauthorized Access Attempt,7,Possible unauthorized access detected: /file?name=../../etc/passwd
+2026-08-13 16:08:14,Web Security,Suspicious Input Validation,6,Suspicious input detected: /search?q=<script>alert(1)</script>
+2026-08-13 16:08:14,Web Security,Suspicious Input Validation,6,Suspicious input detected: /file?name=../../etc/passwd
+2026-08-13 16:08:14,Web Security,Missing Security Headers,5,"Missing security headers: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Strict-Transport-Security"
+2026-08-13 16:08:14,Web Security,Missing Security Headers,5,"Missing security headers: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Strict-Transport-Security"
+2026-08-13 16:08:14,Web Security,Missing Security Headers,5,"Missing security headers: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Strict-Transport-Security"
+2026-08-13 16:08:14,Web Security,Missing Security Headers,5,"Missing security headers: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Strict-Transport-Security"
+2026-08-13 16:08:14,Web Security,Missing Security Headers,5,"Missing security headers: Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, Strict-Transport-Security"

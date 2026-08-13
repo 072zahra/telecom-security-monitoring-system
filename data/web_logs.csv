@@ -1,0 +1,7 @@
+ip,user,request,status,url,headers
+192.168.1.10,admin,"/login?id=1 OR 1=1",403,/login,{}
+192.168.1.20,guest,"/search?q=<script>alert(1)</script>",200,/search,{}
+192.168.1.30,unknown,/admin/users,403,/admin/users,{}
+192.168.1.40,guest,/file?name=../../etc/passwd,403,/file,"{}"
+192.168.1.50,user1,/login,200,/login,"{""Content-Type"":""text/html""}"
+192.168.1.60,user2,/home,200,/home,"{""Content-Security-Policy"":""default-src 'self'"",""X-Content-Type-Options"":""nosniff"",""X-Frame-Options"":""DENY"",""Strict-Transport-Security"":""max-age=31536000""}"
